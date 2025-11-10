@@ -1,0 +1,5 @@
+{
+  "name": "ImpactList",
+  "description": "An AI-powered application to transform content into actionable plans. Ingest documents, YouTube videos, or text to generate prioritized to-do lists, manage them in a Kanban board, and get guidance from a contextual AI coach.",
+  "requestFramePermissions": []
+}
